@@ -134,6 +134,17 @@ footer ul a {
     }
 }
 
+label {
+    color: #fff;
+    padding: 5px;
+    margin: 5px;
+}
+
+input {
+    height: 30px;
+    width: 200px;
+}
+
 @media (min-width: 768px) {
     header .log-reg #sign-up {
         display: inline-block;
